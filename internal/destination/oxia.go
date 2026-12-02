@@ -21,7 +21,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/oxia-db/oxia/oxia"
+	"github.com/oxia-db/oxia-client-go"
 )
 
 // Oxia keeps the records of a cluster in an Oxia namespace. The records share
