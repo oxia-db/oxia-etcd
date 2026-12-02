@@ -31,7 +31,7 @@ import (
 
 	"github.com/fsnotify/fsnotify"
 	"github.com/oxia-db/oxia/common/process"
-	"github.com/oxia-db/oxia/oxia"
+	"github.com/oxia-db/oxia-client-go"
 	"github.com/spf13/viper"
 	"go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc"
 	otelprometheus "go.opentelemetry.io/otel/exporters/prometheus"
